@@ -267,6 +267,13 @@ body{padding:0 16px 24px;background:#0e1012}
 }
 @media(max-width:460px){
  .topbar{height:auto;min-height:54px;flex-wrap:wrap;padding:8px 0}
+
+ .media-item{position:relative}
+ .media-item>span:nth-child(2){flex:1}
+ .media-remove{flex:0 0 25px;width:25px;height:25px;border:1px solid #65404b;border-radius:4px;background:#292125;color:#ff9caf;font:700 17px/1 system-ui;cursor:pointer}
+ .media-remove:hover{border-color:#ff7893;background:#43232d;color:#fff}
+ .media-item.pointer-dragging .media-remove{pointer-events:none}
+ .visualizer-controls select{min-width:0}
  .top-actions{gap:5px;flex-wrap:wrap}
  .top-actions .toolbar-button{font-size:9px;padding:6px 7px}
  .version-badge{font-size:8px}

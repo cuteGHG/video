@@ -27,6 +27,13 @@ The browser build deliberately uses browser-native media decoding and Canvas com
 - Transition styles: Crossfade, Dip to Black, Wipe, Push and Zoom; duration is adjustable.
 - The Program output and any external output window show only the Program composition, not uncommitted Preview edits.
 
+## Displays, Program visuals and media cleanup (BETA v0.8.9)
+- Once browser permission for **Window Management** is granted, connected displays are detected automatically and refreshed when the display setup changes. Use **Bildschirm wählen** to grant permission or rescan, then choose a display before opening the output window.
+- Generators keep animating while visible in Program, and visualizers receive the live microphone signal in both Preview and Program. Use **Übergang starten** to take Preview visuals live.
+- The visualizer offers Mirror Bars, Oscilloscope, Radial Burst and Pulse Glow alongside the original styles.
+- Remove an imported source with its × button or swipe its item to the left.
+- Browser security does not allow a web page to stay above other desktop applications or draw over the operating-system pointer. Fullscreen output hides the pointer while it is over the output window.
+
 ## OpenVJ-style Layer / Clip Grid (BETA v0.3.0)
 - The Clip Grid is arranged as rows (layers) and columns (clip slots).
 - Importing media creates a new layer. Multiple clips can be assigned to the same layer by selecting a clip in the media library and tapping an empty slot, or dragging it into a slot.
